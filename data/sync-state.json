@@ -1,8 +1,8 @@
 {
-  "rssSha256": "2f81b4c207eb3ff0cfe11d437cce02e537330e53bdd78991724367c2c1c4eef3",
-  "upstreamCommit": "53979fafe68942fad0e6a2989da378d026da89aa",
+  "rssSha256": "97fd46b1cb239494aa930226beacd6547c8f06e704e143682772ac546d18e78c",
+  "upstreamCommit": "a9e53069f748daab25b7aebcabf0ddbcdc2d6e86",
   "latestIssue": 421,
   "issueCount": 421,
-  "syncedAt": "2026-11-27T21:31:58.908Z",
-  "runUrl": "https://github.com/WenHe233/weekly-rss/actions/runs/46070820653"
+  "syncedAt": "2026-11-28T20:28:02.217Z",
+  "runUrl": "https://github.com/WenHe233/weekly-rss/actions/runs/46186487908"
 }
